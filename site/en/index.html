@@ -40,6 +40,9 @@
 {"@type":"Person","@id":"https://mesori.app/#dev","name":"Omar Mahmoud Ahmed","email":"omar.mahmoud.ahmed.01@gmail.com","url":"https://mesori.app/developer-portfolio/"},
 {"@type":"MobileApplication","@id":"https://mesori.app/#app","name":"Mesori","alternateName":["ميسوري"],"description":"Free educational quiz game about the history of Ancient Egypt, for ages 13+.","url":"https://mesori.app/","installUrl":"https://play.google.com/store/apps/details?id=com.omarmahmoud.mesori","image":"https://mesori.app/og-image.png","operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":"en","audience":{"@type":"PeopleAudience","suggestedMinAge":13},"author":{"@id":"https://mesori.app/#dev"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"privacyPolicy":"https://mesori.app/privacy-policy"}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is Mesori free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Google Play version shows ads. The iPhone web app does not."}}, {"@type": "Question", "name": "What age is Mesori for?", "acceptedAnswer": {"@type": "Answer", "text": "Mesori is for ages 13 and up, and is not directed to children under 13."}}, {"@type": "Question", "name": "Is Mesori available on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "It is not on the App Store. There is a web app you can add to your Home Screen from Safari, with the same questions, levels, points, leaderboard and player challenges. Come-back reminders are not available on the iPhone version yet."}}, {"@type": "Question", "name": "What levels are there?", "acceptedAnswer": {"@type": "Answer", "text": "Five progressive levels: Easy, Medium, Hard, Very Hard, and Advanced."}}, {"@type": "Question", "name": "Can I play against other players?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play 1-vs-1 matches and send friendly invites, or practice against a bot."}}]}
+</script>
 </head>
 <body>
 <div id="bar" class="fixed inset-x-0 top-0 z-50 h-1 origin-left scale-x-0 bg-gradient-to-r from-gold-700 via-gold-400 to-nile" aria-hidden="true"></div>
@@ -79,7 +82,17 @@
 
   <section class="sec"><div class="wrap reveal"><h2 class="h2">What is Mesori?</h2><p class="max-w-2xl text-lg">Mesori is an educational quiz game about the history of Ancient Egypt. Progress through levels from easy to advanced, collect points and badges, and compete with other players on the leaderboard. It is built for learning, revision, and friendly competition.</p></div></section>
 
-  <section class="sec bg-sand-100/70"><div class="wrap reveal"><h2 class="h2">Inside the app</h2>
+  <section class="sec" id="faq"><div class="wrap reveal"><h2 class="h2" id="faq-title">Frequently asked questions</h2>
+  <div class="max-w-2xl">
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">Is Mesori free?</summary><p class="mt-3 text-lg">Yes. The Google Play version shows ads. The iPhone web app does not.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">What age is Mesori for?</summary><p class="mt-3 text-lg">Mesori is for ages 13 and up, and is not directed to children under 13.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">Is Mesori available on iPhone?</summary><p class="mt-3 text-lg">It is not on the App Store. There is a web app you can add to your Home Screen from Safari, with the same questions, levels, points, leaderboard and player challenges. Come-back reminders are not available on the iPhone version yet.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">What levels are there?</summary><p class="mt-3 text-lg">Five progressive levels: Easy, Medium, Hard, Very Hard, and Advanced.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">Can I play against other players?</summary><p class="mt-3 text-lg">Yes. You can play 1-vs-1 matches and send friendly invites, or practice against a bot.</p></details>
+  </div>
+</div></section>
+
+<section class="sec bg-sand-100/70"><div class="wrap reveal"><h2 class="h2">Inside the app</h2>
     <div class="-mx-5 flex snap-x gap-4 overflow-x-auto px-5 pb-4 md:justify-center" tabindex="0" role="region" aria-label="App screenshots"><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-home.webp" alt="Mesori app: Home" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-duel.webp" alt="Mesori app: Challenge arena" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-leaderboard.webp" alt="Mesori app: Leaderboard" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-profile.webp" alt="Mesori app: Profile" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure></div></div></section>
 
   <section class="sec"><div class="wrap reveal"><h2 class="h2">Features</h2>

@@ -40,6 +40,9 @@
 {"@type":"Person","@id":"https://mesori.app/#dev","name":"Omar Mahmoud Ahmed","email":"omar.mahmoud.ahmed.01@gmail.com","url":"https://mesori.app/developer-portfolio/"},
 {"@type":"MobileApplication","@id":"https://mesori.app/#app","name":"Mesori ميسوري","alternateName":"ميسوري","description":"Educational quiz game about the history of Ancient Egypt. لعبة أسئلة تعليمية عن تاريخ مصر القديمة.","url":"https://mesori.app/","installUrl":"https://play.google.com/store/apps/details?id=com.omarmahmoud.mesori","image":"https://mesori.app/og-image.png","operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":"ar","audience":{"@type":"PeopleAudience","suggestedMinAge":13},"author":{"@id":"https://mesori.app/#dev"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"privacyPolicy":"https://mesori.app/privacy-policy"}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "هل ميسوري مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، ميسوري مجانية. نسخة Google Play فيها إعلانات، أما نسخة الويب على iPhone فمفيهاش إعلانات."}}, {"@type": "Question", "name": "ما العمر المناسب للعبة؟", "acceptedAnswer": {"@type": "Answer", "text": "ميسوري موجّهة لمن بلغ 13 سنة فأكثر، وغير موجّهة للأطفال دون هذا السن."}}, {"@type": "Question", "name": "هل ميسوري متاحة على iPhone؟", "acceptedAnswer": {"@type": "Answer", "text": "مش منشورة على App Store، لكن فيه نسخة ويب تقدر تضيفها للشاشة الرئيسية من Safari، وبتعمل بنفس الأسئلة والمستويات والنقاط ولوحة المتصدرين والتحديات بين اللاعبين. تذكيرات العودة مش متاحة في نسخة iPhone حالياً."}}, {"@type": "Question", "name": "ما مستويات الأسئلة؟", "acceptedAnswer": {"@type": "Answer", "text": "خمسة مستويات متدرجة: سهل، متوسط، صعب، صعب جداً، ومتقدّم."}}, {"@type": "Question", "name": "هل أقدر ألعب ضد لاعبين تانيين؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، فيه مباريات 1 ضد 1 ودعوات ودّية مع لاعبين تانيين، ولو عايز تتدرّب لوحدك تقدر تلعب ضد بوت."}}]}
+</script>
 </head>
 <body>
 <div id="bar" class="fixed inset-x-0 top-0 z-50 h-1 origin-left scale-x-0 bg-gradient-to-r from-gold-700 via-gold-400 to-nile" aria-hidden="true"></div>
@@ -79,7 +82,17 @@
 
   <section class="sec"><div class="wrap reveal"><h2 class="h2">ما هو ميسوري؟</h2><p class="max-w-2xl text-lg">ميسوري لعبة أسئلة تعليمية عن تاريخ مصر القديمة. تتعلّم من خلال مستويات متدرجة من السهل إلى المتقدّم، وتجمع النقاط والشارات، وتتنافس مع لاعبين آخرين على لوحة المتصدرين. المحتوى مناسب للتعلّم والمراجعة والمنافسة الودّية.</p></div></section>
 
-  <section class="sec bg-sand-100/70"><div class="wrap reveal"><h2 class="h2">شوف التطبيق من جوّه</h2>
+  <section class="sec" id="faq"><div class="wrap reveal"><h2 class="h2" id="faq-title">أسئلة شائعة</h2>
+  <div class="max-w-2xl">
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">هل ميسوري مجانية؟</summary><p class="mt-3 text-lg">نعم، ميسوري مجانية. نسخة Google Play فيها إعلانات، أما نسخة الويب على iPhone فمفيهاش إعلانات.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">ما العمر المناسب للعبة؟</summary><p class="mt-3 text-lg">ميسوري موجّهة لمن بلغ 13 سنة فأكثر، وغير موجّهة للأطفال دون هذا السن.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">هل ميسوري متاحة على iPhone؟</summary><p class="mt-3 text-lg">مش منشورة على App Store، لكن فيه نسخة ويب تقدر تضيفها للشاشة الرئيسية من Safari، وبتعمل بنفس الأسئلة والمستويات والنقاط ولوحة المتصدرين والتحديات بين اللاعبين. تذكيرات العودة مش متاحة في نسخة iPhone حالياً.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">ما مستويات الأسئلة؟</summary><p class="mt-3 text-lg">خمسة مستويات متدرجة: سهل، متوسط، صعب، صعب جداً، ومتقدّم.</p></details>
+    <details class="card mt-4"><summary class="cursor-pointer font-messiri text-xl font-bold text-gold-800">هل أقدر ألعب ضد لاعبين تانيين؟</summary><p class="mt-3 text-lg">أيوه، فيه مباريات 1 ضد 1 ودعوات ودّية مع لاعبين تانيين، ولو عايز تتدرّب لوحدك تقدر تلعب ضد بوت.</p></details>
+  </div>
+</div></section>
+
+<section class="sec bg-sand-100/70"><div class="wrap reveal"><h2 class="h2">شوف التطبيق من جوّه</h2>
     <div class="-mx-5 flex snap-x gap-4 overflow-x-auto px-5 pb-4 md:justify-center" tabindex="0" role="region" aria-label="لقطات شاشة من التطبيق"><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-home.webp" alt="تطبيق ميسوري: الصفحة الرئيسية" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-duel.webp" alt="تطبيق ميسوري: ساحة التحدي" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-leaderboard.webp" alt="تطبيق ميسوري: قائمة المتصدرين" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure><figure class="phone w-[200px] md:w-[220px]"><img src="/img/shot-profile.webp" alt="تطبيق ميسوري: معلوماتي" width="480" height="1148" loading="lazy" decoding="async" class="block h-auto w-full"></figure></div></div></section>
 
   <section class="sec"><div class="wrap reveal"><h2 class="h2">المميزات</h2>
